@@ -84,3 +84,11 @@ hp, hc = ls.SimInspiralChooseTDWaveform(m1,m2,s1x,s1y,s1z,s2x,s2y,s2z,distance,
 Note that Tanja's code is currently only in Mma and thus likely very slow. Option 1 seems more feasible.
 Ideally find a student to work on this.
 
+
+## Updates Jan 2017
+
+Michael, Jan 10: 
+  * It would be beneficial to build the surrogate on top of existing SEOBNRv4ROM (LAL code)
+  * We can reuse the low frequency amplitude and phasing of SEOBNRv4ROM up to some frequency where we deem tidal effects important enough so that we must include them; Michael looked at one example and Mf ~ 0.002 seemed reasonable, but this remains to be checked
+  * Michael to provide amplitude-phase XLAL function in SEOBNRv4ROM, so we don't need to deal with phase unwrapping
+  * Michael has more utility functions that could be useful and should be added to the repo
