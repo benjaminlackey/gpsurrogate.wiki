@@ -98,33 +98,34 @@ Michael, Jan 10:
   Discussion: Vivien, Tanja, Tim, Andrea, Michael
 
 Michael's notes:
-    * various parameters need to be set from universal relations or hardwired
-        * compactness M_NS/R_NS
-        * dimensionless quadrupolar Love number k_2
-        * dimensionless octupolar Love number k_3
-        * quadrupolar f-mode dimensionless frequency omega_02
-        * octupolar f-mode dimensionless frequency omega_03
-    * TODO:
-        * universal relation to provide the mapping; maybe even a prescription for the space orthogonal to the mapping
-        * need to assess how well these relations work over the parameter space
-        * Andrea to dig out these relations and post them
-    * want to only specify: m1, m2, chi1, chi2, lamda1hat, lambda2hat
-    * Andrea: have version of TEOB based on SEOBNRv2, SEOBNRv4
-    * apparently Jolien has coded up tidal deformability / EOS: find out from Ben
-    * Parameter ranges for ROM (BNS):
-        * What is the highest mass-ratio? (Lowest: equal-mass)
-            * physically above q=2 can't form; q=3 is really restricting based on EOS
-            * TODO: needs to be checked at q=4 whether model is reasonable there
-        * What is the maximum spin on the NSs?
-            * Tim: can be even above 1 for quark stars. For all reasonable EOS 0.7 would be high enough.
-            * So, stick with 0.7?
-        * What is the maximum tidal deformability?
-            * Ben mentions later that 10000 is a conservative upper bound.
-            * Could make sense to let the Love number be negative (gravastars?)
-    * TEOBBNS uses info from NR on where to taper it off; can be non-smooth at the moment; Andrea will fix this
-    * Michael: modifying MPI code to generate EOB waveforms from code used for SEOBNRv4ROM; straightforward; just need parameter mapping
-    * Could make sense to build model on top of SEOBNRv4ROM
-    * also need full length BNS waveforms for validation
-    * can _opt be used? It would help a lot with memory issues in waveform generation
-        * Andrea: there are additional frequency dependent parameters; derivatives of Fresnel functions; Zach doesn't want to help
-    * Andrea: cherry-pick recent linking fix from master to TEOBNS branch  / or rebase against master
+
+  * various parameters need to be set from universal relations or hardwired
+      * compactness M_NS/R_NS
+      * dimensionless quadrupolar Love number k_2
+      * dimensionless octupolar Love number k_3
+      * quadrupolar f-mode dimensionless frequency omega_02
+      * octupolar f-mode dimensionless frequency omega_03
+  * TODO:
+      * universal relation to provide the mapping; maybe even a prescription for the space orthogonal to the mapping
+      * need to assess how well these relations work over the parameter space
+      * Andrea to dig out these relations and post them
+  * want to only specify: m1, m2, chi1, chi2, lamda1hat, lambda2hat
+  * Andrea: have version of TEOB based on SEOBNRv2, SEOBNRv4
+  * apparently Jolien has coded up tidal deformability / EOS: find out from Ben
+  * Parameter ranges for ROM (BNS):
+      * What is the highest mass-ratio? (Lowest: equal-mass)
+          * physically above q=2 can't form; q=3 is really restricting based on EOS
+          * TODO: needs to be checked at q=4 whether model is reasonable there
+      * What is the maximum spin on the NSs?
+          * Tim: can be even above 1 for quark stars. For all reasonable EOS 0.7 would be high enough.
+          * So, stick with 0.7?
+      * What is the maximum tidal deformability?
+          * Ben mentions later that 10000 is a conservative upper bound.
+          * Could make sense to let the Love number be negative (gravastars?)
+  * TEOBBNS uses info from NR on where to taper it off; can be non-smooth at the moment; Andrea will fix this
+  * Michael: modifying MPI code to generate EOB waveforms from code used for SEOBNRv4ROM; straightforward; just need parameter mapping
+  * Could make sense to build model on top of SEOBNRv4ROM
+  * also need full length BNS waveforms for validation
+  * can _opt be used? It would help a lot with memory issues in waveform generation
+      * Andrea: there are additional frequency dependent parameters; derivatives of Fresnel functions; Zach doesn't want to help
+  * Andrea: cherry-pick recent linking fix from master to TEOBNS branch  / or rebase against master
