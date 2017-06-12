@@ -2,3 +2,37 @@ Welcome to the gpsurrogate wiki!
 
 
 [Brainstorming Dec 2016](https://github.com/benjaminlackey/gpsurrogate/wiki/Brainstorming-Dec-2016)
+
+
+# June 12
+
+* Andrea: TEOB code stalls and oscillates at a large radius
+  * very early on, q~ 3, large Lambda, some spin
+  * not just isolated points: need to look at detailed code quantities to fix
+  
+* Andrea: find region where wfs can be generated
+
+* MP: generate TD waveforms, romspline sampling; hdf5; 
+  * put code for training set into repo
+  * two - three rounds of training sets
+  * two validation sets (random) (O(10000) points)
+    * if too expensive: start at higher frequency
+  * final production: flow = 10 Hz for Mtot=2Msun
+    * Lambda in [0, 10000]
+    * spins [-0.7, 0.7]
+    * mass-ratio [1, 3]
+
+  * initial set: 40Hz
+    * Lambda in [0, 3000]
+    * spins [-0.2, 0.2]
+    * mass-ratio [1, 3]
+    * Mtot=2Msun
+    * Ben: text file for configs (LHD)
+    * validation: randomly uniformly sampled in each parameter (`params = doe.uniform_random_samples(Ndata, limits)
+`)
+
+
+  
+
+
+
