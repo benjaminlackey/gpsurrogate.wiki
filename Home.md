@@ -30,6 +30,9 @@ Welcome to the gpsurrogate wiki!
     * Ben: text file for configs (LHD)
     * validation: randomly uniformly sampled in each parameter (`params = doe.uniform_random_samples(Ndata, limits)
 `)
+    * use latest version of TEOB branch
+    * test corners first
+
 
 
   
