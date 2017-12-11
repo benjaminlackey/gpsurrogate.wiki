@@ -52,6 +52,8 @@ Welcome to the gpsurrogate wiki!
   - Available in /work/mpuer/projects/SEOBNRv4T_surrogate_PE/injections
 * setup PE runs
   - /work/mpuer/projects/SEOBNRv4T_surrogate_PE/PE_SNR*
+  - Point to data pack.
+  - Runs started Dec 11. (Forgot to set chi2 and q prior, so loads of warning messages. Also could add pseudoFourPN.)
 
 ## surrogate for TEOBv4 including quadrupole-monopole terms
 
