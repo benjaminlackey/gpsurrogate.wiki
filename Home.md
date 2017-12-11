@@ -38,6 +38,8 @@ Welcome to the gpsurrogate wiki!
 
 ## PE runs for paper
 
+(Compare against PE run in https://arxiv.org/abs/1610.04742)
+
 * m1=m2=1.4Msun
 * chi1=chi2=0.1, flat spin prior
 * lambda1=lambda2 = 1286 (MS1b)
@@ -57,6 +59,5 @@ Welcome to the gpsurrogate wiki!
 
 
   
-
 
 
