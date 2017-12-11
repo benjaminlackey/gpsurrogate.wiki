@@ -51,6 +51,7 @@ Welcome to the gpsurrogate wiki!
 * compute TEOBv4 injections into frame files (using existing installation)
   - Available in /work/mpuer/projects/SEOBNRv4T_surrogate_PE/injections
 * setup PE runs
+  - /work/mpuer/projects/SEOBNRv4T_surrogate_PE/PE_SNR*
 
 ## surrogate for TEOBv4 including quadrupole-monopole terms
 
