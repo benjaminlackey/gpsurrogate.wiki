@@ -47,6 +47,7 @@ Welcome to the gpsurrogate wiki!
 
 * compile master with patch on vulcan
   - modified pe jhbuild install using git://github.com/mpuerrer/lalsuite
+  - Available in ~/pe/master.sh
 * compute TEOBv4 injections into frame files (using existing installation)
   - Available in /work/mpuer/projects/SEOBNRv4T_surrogate_PE/injections
 * setup PE runs
@@ -61,4 +62,3 @@ Welcome to the gpsurrogate wiki!
 
 
   
-
