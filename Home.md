@@ -45,8 +45,10 @@ Welcome to the gpsurrogate wiki!
 * lambda1=lambda2 = 1286 (MS1b)
 * SNRs 15, 30, 60 for HLV design
 
-* compile master with patch on vulcan 
+* compile master with patch on vulcan
+  - modified pe jhbuild install using git://github.com/mpuerrer/lalsuite
 * compute TEOBv4 injections into frame files (using existing installation)
+  - Available in /work/mpuer/projects/SEOBNRv4T_surrogate_PE/injections
 * setup PE runs
 
 ## surrogate for TEOBv4 including quadrupole-monopole terms
@@ -59,5 +61,4 @@ Welcome to the gpsurrogate wiki!
 
 
   
-
 
