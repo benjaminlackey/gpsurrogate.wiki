@@ -34,6 +34,26 @@ Welcome to the gpsurrogate wiki!
     * Ben sends piece of code for universal relations
     * test corners first: then give Ben OK to send LHD configs
 
+# Remaining steps
+
+## PE runs for paper
+
+* m1=m2=1.4Msun
+* chi1=chi2=0.1, flat spin prior
+* lambda1=lambda2 = 1286 (MS1b)
+* SNRs 15, 30, 60 for HLV design
+
+* compile master with patch on vulcan 
+* compute TEOBv4 injections into frame files (using existing installation)
+* setup PE runs
+
+## surrogate for TEOBv4 including quadrupole-monopole terms
+
+* Sylvain will send patch
+  - there will be some comparison against Tanja's Mathematica code
+  - review of this??
+* Install master with this patch on vulcan
+* Generate training and validation sets from f_min=20Hz
 
 
   
