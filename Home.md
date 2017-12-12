@@ -55,6 +55,15 @@ Welcome to the gpsurrogate wiki!
   - Point to data pack.
   - Runs started Dec 11. (Forgot to set chi2 and q prior, so loads of warning messages. Also could add pseudoFourPN.)
 
+## surrogate comparison (spline choices)
+
+* generate sparse grid for linear spline: derive power law for TF2
+* add sparse grids to HDF5
+* implement this in LAL; have an internal switch where one can pick linear or cubic splines
+  - what are the speed / accuracy tradeoffs -- ideally make it so that accuracy is comparable (for an example config)
+  - is this faster than standard TF2; if so, under which conditions
+  - if this yields interesting results discuss it in the paper
+
 ## surrogate for TEOBv4 including quadrupole-monopole terms
 
 * Sylvain will send patch
