@@ -40,40 +40,45 @@ Welcome to the gpsurrogate wiki!
 
 (Compare against PE run in https://arxiv.org/abs/1610.04742)
 
-* m1=m2=1.4Msun
-* chi1=chi2=0.1, flat spin prior
-* lambda1=lambda2 = 1286 (MS1b)
-* SNRs 15, 30, 60 for HLV design
+Parameter choices
+  * m1=m2=1.4Msun
+  * chi1=chi2=0.1, flat spin prior
+  * lambda1=lambda2 = 1286 (MS1b)
+  * SNRs 15, 30, 60 for HLV design
 
-* compile master with patch on vulcan
+* [x] compile master with patch on vulcan
   - modified pe jhbuild install using git://github.com/mpuerrer/lalsuite
   - Available in ~/pe/master.sh
-* compute TEOBv4 injections into frame files (using existing installation)
+* [x] compute TEOBv4 injections into frame files (using existing installation)
   - Available in /work/mpuer/projects/SEOBNRv4T_surrogate_PE/injections
-* setup PE runs
-  - /work/mpuer/projects/SEOBNRv4T_surrogate_PE/PE_SNR*
-  - Point to data pack.
-  - Runs started Dec 11. (Forgot to set chi2 and q prior, so loads of warning messages. Also could add pseudoFourPN.)
-  - Bug in times.txt fixed. All runs started after maintenance, Dec 19.
-  - Preview postproc pages:
-    [SNR60](https://galahad.aei.mpg.de/~mpuer/LVC/SEOBNRv4T_surrogate_PE/PE_SNR60/lalinferencemcmc/SEOBNRv4T_surrogate/1197042098.0-0/V1H1L1/posplots.html)
+* [x] setup PE runs
+  - [x] /work/mpuer/projects/SEOBNRv4T_surrogate_PE/PE_SNR*
+  - [x] Point to data pack.
+  - [x] Runs started Dec 11. (Forgot to set chi2 and q prior, so loads of warning messages. Also could add pseudoFourPN.)
+  - [x] Bug in times.txt fixed.
+  - [x] All runs started after vulcan maintenance, Dec 19.
+  - [ ] Wait for runs to complete and look at postproc pages:
+    [SNR60](https://galahad.aei.mpg.de/~mpuer/LVC/SEOBNRv4T_surrogate_PE/PE_SNR60/lalinferencemcmc/SEOBNRv4T_surrogate/1197042098.0-0/V1H1L1/posplots.html); There is a second run since the original only lost one temperature chain: SNR60_2
+    [SNR30](https://galahad.aei.mpg.de/~mpuer/LVC/SEOBNRv4T_surrogate_PE/PE_SNR30/lalinferencemcmc/SEOBNRv4T_surrogate/1197042098.0-0/V1H1L1/posplots.html)
+    [SNR15]
+    [PE_SNR60_NRTidal]
 
-## surrogate comparison (spline choices)
+## Surrogate comparison (spline choices)
 
-* generate sparse grid for linear spline: derive power law for TF2
-* add sparse grids to HDF5
-* implement this in LAL; have an internal switch where one can pick linear or cubic splines
+* [x] generate sparse grid for linear spline: derive power law for TF2:
+* [ ] add sparse grids to HDF5
+* [ ] implement this in LAL; have an internal switch where one can pick linear or cubic splines
   - what are the speed / accuracy tradeoffs -- ideally make it so that accuracy is comparable (for an example config)
   - is this faster than standard TF2; if so, under which conditions
   - if this yields interesting results discuss it in the paper
 
-## surrogate for TEOBv4 including quadrupole-monopole terms
+## Surrogate for TEOBv4 including quadrupole-monopole terms
 
-* Sylvain will send patch
+* [x] Sylvain will send patch
   - there will be some comparison against Tanja's Mathematica code
   - review of this??
-* Install master with this patch on vulcan
-* Generate training and validation sets from f_min=20Hz
+* [ ] Install master with this patch on vulcan
+* [ ] Generate training and validation sets from f_min=20Hz
 
 
   
