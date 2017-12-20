@@ -77,10 +77,11 @@ Parameter choices
 
 * [x] Sylvain has updated code
   - git@git.ligo.org:sylvain.marsat/lalsuite.git (access is set to internal), you should be able to checkout the branch SEOBNRv4T. Note that this branch includes the renaming of the approximant.
-  - cloned in vulcan:~/src/SM/lalsuite
   - there will be some comparison against Tanja's Mathematica code
-  - review of this??
-* [ ] Install master with this patch on vulcan
+  - review of this? -- to be presented to orig review team
+* [x] Install SEOBNRv4T on Sylvain's branch on vulcan
+  - cloned in vulcan:~/src/SM/lalsuite
+  - to use `source /home/mpuer/SEOBNRv4T/etc/lalsuite-user-env.sh`
 * [ ] Generate training and validation sets from f_min=20Hz
 
 
