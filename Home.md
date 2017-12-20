@@ -62,6 +62,7 @@ Parameter choices
     [SNR30](https://galahad.aei.mpg.de/~mpuer/LVC/SEOBNRv4T_surrogate_PE/PE_SNR30/lalinferencemcmc/SEOBNRv4T_surrogate/1197042098.0-0/V1H1L1/posplots.html)
     [SNR15]
     [PE_SNR60_NRTidal]
+* [x] run on GW170817
 
 ## Surrogate comparison (spline choices)
 
