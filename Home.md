@@ -75,7 +75,8 @@ Parameter choices
 
 ## Surrogate for TEOBv4 including quadrupole-monopole terms
 
-* [x] Sylvain will send patch
+* [x] Sylvain has updated code
+  - git@git.ligo.org:sylvain.marsat/lalsuite.git (access is set to internal), you should be able to checkout the branch SEOBNRv4T. Note that this branch includes the renaming of the approximant.
   - there will be some comparison against Tanja's Mathematica code
   - review of this??
 * [ ] Install master with this patch on vulcan
