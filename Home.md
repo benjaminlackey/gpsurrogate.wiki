@@ -89,9 +89,12 @@ shell script                   | configurations                                |
 -------------------------------|-----------------------------------------------|----------------
 test_train_20Hz.sh             | params_trainset_corners_lhd.txt               | 32 corners and 128 LHD points
 test_validation_20Hz.sh        | params_testset1.txt                           | 1000 points, random uniform
-test_validation2_20Hz.sh       | params_testset2.txt                           | missing file??
+test_validation2_20Hz.sh       | params_testset2.txt                           | 1000 points, random uniform
 test_refine_iteration1_20Hz.sh | uncsamp_from_lhd_trainset_iteration1_5col.txt | 200
 test_Dec5_20Hz.sh              | uncsamp_from_lhd_trainset_500_Dec5.txt        | 500
 
-
+  - Something had happened to `params_testset2.txt`. I restored it from the last version where it appears. The Oct17 change was to expand the lambda1,2 range. (`_pre_Oct17.txt` files are also around, but now obsolete.)
+```
+wget https://raw.githubusercontent.com/benjaminlackey/gpsurrogate/35b9da2e3652a2a37b22e47d9cec7f3fb2174a7a/src/TEOB_generation/runs/set1/params_testset2.txt
+```
   
