@@ -91,6 +91,7 @@ Parameter choices
     - [ ] test_validation2_20Hz.sh
     - [ ] test_refine_iteration1_20Hz.sh
     - [ ] test_Dec5_20Hz.sh
+  - [ ] Clean up raw data on vulcan: 1.6T	/work/mpuer/projects/gpsurrogate/set1
 
 shell script                   | configurations                                | length of cfgs
 -------------------------------|-----------------------------------------------|----------------
