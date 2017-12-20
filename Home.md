@@ -87,8 +87,8 @@ Parameter choices
 
 shell script                   | configurations                                | length of cfgs
 -------------------------------|-----------------------------------------------|----------------
-test_train_20Hz.sh             | params_trainset_corners_lhd.txt               | 164
-test_validation_20Hz.sh        | params_testset1.txt                           | 1004
+test_train_20Hz.sh             | params_trainset_corners_lhd.txt               | 32 corners and 128 LHD points
+test_validation_20Hz.sh        | params_testset1.txt                           | 1000 points, random uniform
 test_validation2_20Hz.sh       | params_testset2.txt                           | missing file??
 test_refine_iteration1_20Hz.sh | uncsamp_from_lhd_trainset_iteration1_5col.txt | 200
 test_Dec5_20Hz.sh              | uncsamp_from_lhd_trainset_500_Dec5.txt        | 500
