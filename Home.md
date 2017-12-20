@@ -54,6 +54,9 @@ Welcome to the gpsurrogate wiki!
   - /work/mpuer/projects/SEOBNRv4T_surrogate_PE/PE_SNR*
   - Point to data pack.
   - Runs started Dec 11. (Forgot to set chi2 and q prior, so loads of warning messages. Also could add pseudoFourPN.)
+  - Bug in times.txt fixed. All runs started after maintenance, Dec 19.
+  - Preview postproc pages:
+    [SNR60](https://galahad.aei.mpg.de/~mpuer/LVC/SEOBNRv4T_surrogate_PE/PE_SNR60/lalinferencemcmc/SEOBNRv4T_surrogate/1197042098.0-0/V1H1L1/posplots.html)
 
 ## surrogate comparison (spline choices)
 
