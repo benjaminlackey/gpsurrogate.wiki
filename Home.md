@@ -84,6 +84,7 @@ Parameter choices
   - to use `source /home/mpuer/SEOBNRv4T/etc/lalsuite-user-env.sh`
 * [ ] Generate training and validation sets from f_min=20Hz
   - /home/mpuer/projects/gpsurrogate/src/TEOB_generation/runs/set1
+
 shell script                   | configurations                                | length of cfgs
 -------------------------------|-----------------------------------------------|----------------
 test_train_20Hz.sh             | params_trainset_corners_lhd.txt               | 164
