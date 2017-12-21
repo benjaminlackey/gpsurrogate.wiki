@@ -86,8 +86,8 @@ Parameter choices
   - The table below shows the traning and validation sets copied from `/home/mpuer/projects/gpsurrogate/src/TEOB_generation/runs/set1`.
   - The data will appear in `vulcan:/work/mpuer/projects/gpsurrogate/QM/20Hz`.
   - Status of runs
-    - [ ] test_train_20Hz.sh: started Dec 20 pinatubo
-    - [ ] test_validation_20Hz.sh
+    - [x] test_train_20Hz.sh: started Dec 20 pinatubo (on 24 cores: ~ 10 cfgs/hour)
+    - [ ] test_validation_20Hz.sh: started Dec 21 pinatubo
     - [ ] test_validation2_20Hz.sh
     - [ ] test_refine_iteration1_20Hz.sh
     - [ ] test_Dec5_20Hz.sh
