@@ -82,15 +82,15 @@ Parameter choices
 * [x] Install SEOBNRv4T on Sylvain's branch on vulcan
   - cloned in vulcan:~/src/SM/lalsuite
   - to use `source /home/mpuer/SEOBNRv4T/etc/lalsuite-user-env.sh`
-* [ ] Generate training and validation sets from f_min=20Hz
+* [x] Generate training and validation sets from f_min=20Hz
   - The table below shows the traning and validation sets copied from `/home/mpuer/projects/gpsurrogate/src/TEOB_generation/runs/set1`.
   - The data will appear in `vulcan:/work/mpuer/projects/gpsurrogate/QM/20Hz`.
-  - Status of runs
+  - Status of runs: All done
     - [x] test_train_20Hz.sh: started Dec 20 pinatubo (on 24 cores: ~ 10 cfgs/hour)
-    - [ ] test_validation_20Hz.sh: started Dec 21 pinatubo
-    - [ ] test_validation2_20Hz.sh
-    - [ ] test_refine_iteration1_20Hz.sh
-    - [ ] test_Dec5_20Hz.sh
+    - [x] test_validation_20Hz.sh: started Dec 21 pinatubo
+    - [x] test_validation2_20Hz.sh
+    - [x] test_refine_iteration1_20Hz.sh
+    - [x] test_Dec5_20Hz.sh    -- one configuration failed
   - [ ] Clean up raw data on vulcan: 1.6T	/work/mpuer/projects/gpsurrogate/set1
 
 shell script                   | configurations                                | length of cfgs
