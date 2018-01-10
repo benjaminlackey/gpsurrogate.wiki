@@ -91,6 +91,7 @@ Parameter choices
     - [x] test_validation2_20Hz.sh
     - [x] test_refine_iteration1_20Hz.sh
     - [x] test_Dec5_20Hz.sh    -- one configuration failed
+    - [ ] params_testset1d_S1_20Hz.sh: started Jan 10
   - [ ] Clean up raw data on vulcan: 1.6T	/work/mpuer/projects/gpsurrogate/set1
 
 shell script                   | configurations                                | length of cfgs
@@ -100,6 +101,8 @@ test_validation_20Hz.sh        | params_testset1.txt                           |
 test_validation2_20Hz.sh       | params_testset2.txt                           | 1000 points, random uniform
 test_refine_iteration1_20Hz.sh | uncsamp_from_lhd_trainset_iteration1_5col.txt | 200
 test_Dec5_20Hz.sh              | uncsamp_from_lhd_trainset_500_Dec5.txt        | 500
+params_testset1d_S1_20Hz.sh    | params_testset1d_S1.txt                       | 51
+
 
   - Something had happened to `params_testset2.txt`. I restored it from the last version where it appears. The Oct17 change was to expand the lambda1,2 range. (`_pre_Oct17.txt` files are also around, but now obsolete.)
 ```
