@@ -58,9 +58,8 @@ Parameter choices
   - [x] Bug in times.txt fixed.
   - [x] All runs started after vulcan maintenance, Dec 19.
   - [ ] Check run progress: `/work/mpuer/projects/SEOBNRv4T_surrogate_PE/check_lalinf_progress.sh`
-  - [ ] Wait for runs to complete and look at postproc pages:
-    * [SNR60](https://galahad.aei.mpg.de/~mpuer/LVC/SEOBNRv4T_surrogate_PE/PE_SNR60/lalinferencemcmc/SEOBNRv4T_surrogate/1197042098.0-0/V1H1L1/posplots.html); lost one temperature chain
-    * [SNR60_2](https://galahad.aei.mpg.de/~mpuer/LVC/SEOBNRv4T_surrogate_PE/PE_SNR60_2/lalinferencemcmc/SEOBNRv4T_surrogatepseudoFourPN/1197042098.0-0/V1H1L1/posplots.html)
+  - [ ] Wait for runs to complete and look at postproc pages: 
+    * [SNR60](https://galahad.aei.mpg.de/~mpuer/LVC/SEOBNRv4T_surrogate_PE/PE_SNR60_2/lalinferencemcmc/SEOBNRv4T_surrogatepseudoFourPN/1197042098.0-0/V1H1L1/posplots.html); [first run](https://galahad.aei.mpg.de/~mpuer/LVC/SEOBNRv4T_surrogate_PE/PE_SNR60/lalinferencemcmc/SEOBNRv4T_surrogate/1197042098.0-0/V1H1L1/posplots.html) lost one temperature chain
     * [PE_SNR60_NRTidal](https://galahad.aei.mpg.de/~mpuer/LVC/SEOBNRv4T_surrogate_PE/PE_SNR60_NRTidal/lalinferencemcmc/SEOBNRv4_ROM_NRTidal/1197042098.0-0/V1H1L1/posplots.html)
     * [SNR30](https://galahad.aei.mpg.de/~mpuer/LVC/SEOBNRv4T_surrogate_PE/PE_SNR30/lalinferencemcmc/SEOBNRv4T_surrogate/1197042098.0-0/V1H1L1/posplots.html)
     * [SNR20](https://galahad.aei.mpg.de/~mpuer/LVC/SEOBNRv4T_surrogate_PE/PE_SNR20/lalinferencemcmc/SEOBNRv4T_surrogate/1197042098.0-0/V1H1L1/posplots.html)
